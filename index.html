@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Shiro ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: #fff7fa;
+    color: #351629;
+    overflow-x: hidden;
+}
+
+/* NAVIGATION */
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 15px 6%;
+    background: rgba(255, 247, 250, 0.95);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    box-shadow: 0 3px 15px #00000010;
+}
+
+nav h3 {
+    color: #7c214c;
+    letter-spacing: 2px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #7c214c;
+    font-weight: bold;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 100px 20px 60px;
+    color: white;
+
+    background:
+        linear-gradient(135deg, #270d20dd, #7c214cbb),
+        url("images/memory-1.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 800px;
+    animation: fadeUp 1.5s ease;
+}
+
+.hero small {
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #ffd7e8;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 9vw, 85px);
+    margin: 25px 0;
+    line-height: 1.1;
+}
+
+.hero p {
+    font-size: 21px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 50px;
+    background: white;
+    color: #7c214c;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #00000030;
+}
+
+.pink-button {
+    background: #7c214c;
+    color: white;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 75px 6%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title small {
+    color: #a04470;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.section-title h2 {
+    font-size: clamp(30px, 5vw, 48px);
+    color: #7c214c;
+    margin: 15px 0;
+}
+
+.section-title p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+    color: #805d70;
+    font-size: 17px;
+}
+
+/* LOVE LETTER */
+
+.letter {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: clamp(25px, 5vw, 50px);
+    border-radius: 25px;
+    line-height: 2;
+    font-size: 18px;
+    box-shadow: 0 15px 40px #7c214c15;
+    border: 1px solid #f3d4e2;
+}
+
+.letter p {
+    margin-bottom: 18px;
+}
+
+/* MESSAGE CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    border-radius: 22px;
+    padding: 28px;
+    border: 1px solid #f0d3e0;
+    box-shadow: 0 10px 30px #7c214c10;
+    transition: 0.4s;
+    animation: fadeUp 1s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px #7c214c25;
+}
+
+.card small {
+    color: #a04470;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.card h3 {
+    color: #7c214c;
+    font-size: 24px;
+    margin: 18px 0;
+}
+
+.card p {
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+/* PHOTO GALLERY */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.photo {
+    background: white;
+    padding: 12px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px #7c214c20;
+    transition: 0.4s;
+}
+
+.photo:hover {
+    transform: rotate(0deg) scale(1.04);
+}
+
+.photo img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.photo p {
+    text-align: center;
+    padding: 15px 5px;
+    color: #7c214c;
+    font-style: italic;
+}
+
+/* LOVE QUESTIONS */
+
+.questions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.question {
+    background: white;
+    padding: 25px;
+    border-radius: 22px;
+    text-align: center;
+    border: 1px solid #f0d3e0;
+    box-shadow: 0 8px 25px #7c214c10;
+}
+
+.question h3 {
+    color: #7c214c;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.question button {
+    border: none;
+    background: #fbe4ee;
+    color: #7c214c;
+    padding: 11px 17px;
+    border-radius: 30px;
+    margin: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.question button:hover {
+    background: #7c214c;
+    color: white;
+}
+
+.answer {
+    margin-top: 15px;
+    color: #a04470;
+    font-weight: bold;
+}
+
+/* CERTIFICATE */
+
+.certificate {
+    max-width: 850px;
+    margin: auto;
+    padding: 15px;
+    background: #fffdf5;
+    border: 3px solid #d4ad61;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px #7c214c15;
+}
+
+.certificate-inner {
+    border: 1px solid #d4ad61;
+    padding: clamp(25px, 6vw, 60px);
+    text-align: center;
+}
+
+.certificate h2 {
+    color: #8a6429;
+    font-size: clamp(30px, 6vw, 48px);
+    margin: 20px 0;
+}
+
+.certificate h3 {
+    font-size: 30px;
+    color: #7c214c;
+    margin: 20px 0;
+}
+
+.certificate p {
+    line-height: 1.9;
+    margin: 15px 0;
+}
+
+.certificate .seal {
+    font-size: 45px;
+    color: #d4ad61;
+}
+
+.signature {
+    margin-top: 30px;
+    border-top: 1px solid #d4ad61;
+    display: inline-block;
+    padding-top: 12px;
+    color: #8a6429;
+    font-style: italic;
+}
+
+/* NEW YEAR WISHES */
+
+.wishes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* MUSIC */
+
+.music {
+    max-width: 750px;
+    margin: auto;
+    background: #f8e4ed;
+    padding: 25px;
+    border-radius: 25px;
+    text-align: center;
+}
+
+.music iframe {
+    width: 100%;
+    height: 200px;
+    border: none;
+    border-radius: 15px;
+}
+
+.music a {
+    color: #7c214c;
+    font-weight: bold;
+}
+
+/* FINAL SURPRISE */
+
+.final {
+    max-width: 1000px;
+    margin: auto;
+    background: linear-gradient(135deg, #4a1230, #9c3d68);
+    color: white;
+    text-align: center;
+    padding: 60px 25px;
+    border-radius: 30px;
+}
+
+.final h2 {
+    font-size: clamp(30px, 6vw, 50px);
+    margin-bottom: 20px;
+}
+
+.final p {
+    font-size: 19px;
+    line-height: 1.9;
+    margin: 20px auto;
+    max-width: 750px;
+}
+
+#finalMessage {
+    display: none;
+    font-size: 25px;
+    color: #ffe1ed;
+    margin-top: 30px;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.heart {
+    display: inline-block;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    15% {
+        transform: scale(1.2);
+    }
+
+    30% {
+        transform: scale(1);
+    }
+}
+
+.confetti {
+    position: fixed;
+    top: -20px;
+    z-index: 999;
+    pointer-events: none;
+    animation: fall 4s linear forwards;
+    font-size: 22px;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    color: #9b7184;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    section {
+        padding: 55px 16px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    .photo img {
+        height: 300px;
+    }
+
+    nav {
+        padding: 13px 16px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h3>MICHAEL ♥ SHIRO</h3>
+    <a href="#surprise">Your Surprise ↓</a>
+</nav>
+
+<!-- HERO -->
+
+<header class="hero">
+    <div class="hero-content">
+        <small>A birthday surprise made with love</small>
+
+        <h1>
+            Happy Birthday,<br>
+            Shiro (Wanjiku)
+            <span class="heart">❤️</span>
+        </h1>
+
+        <p>
+            Celebrating your beautiful heart, your achievements,
+            and the wonderful new year of life ahead of you.
+        </p>
+
+        <a href="#letter" class="button">
+            Open Your Surprise ✨
+        </a>
+    </div>
+</header>
+
+<!-- LOVE LETTER -->
+
+<section id="letter">
+
+    <div class="section-title">
+        <small>A letter from Michael</small>
+        <h2>To My Special Girl 💌</h2>
+    </div>
+
+    <div class="letter">
+
+        <p>Happy birthday, Shiro (Wanjiku), my love. ❤️</p>
+
+        <p>
+            On your special day, I want you to know how grateful
+            I am to have you in my life. You make ordinary moments
+            feel special, and every memory with you means more
+            than words can explain.
+        </p>
+
+        <p>
+            I pray this new year of your life brings you peace,
+            laughter, good health, success, and all the beautiful
+            things your heart has been wishing for.
+            Keep shining and being the wonderful person you are.
+        </p>
+
+        <p>
+            Congratulations, too, on your educational achievement
+            and the certificate you have earned. I am so proud of
+            your hard work and dedication. May this be one of many
+            milestones in a future filled with success.
+        </p>
+
+        <p>
+            Thank you for being part of my story. I hope I get to
+            celebrate many more birthdays with you, make more
+            memories, and keep choosing each other through
+            every season.
+        </p>
+
+        <p>
+            <strong>
+                Happy birthday, sweetheart.
+                I love you, today and always.
+                — Michael ❤️
+            </strong>
+        </p>
+
+    </div>
+
+</section>
+
+<!-- FOUR ROMANTIC MESSAGES -->
+
+<section>
+
+    <div class="section-title">
+        <small>Words from my heart</small>
+        <h2>Four Little Love Letters 💕</h2>
+        <p>
+            Messages about our connection, your support,
+            your birthday, and the future I hope we build.
+        </p>
+    </div>
+
+    <div class="cards">
+
+        <!-- MESSAGE 1 -->
+
+        <div class="card">
+            <small>MESSAGE 01 · OUR CONNECTION</small>
+
+            <h3>You Feel Like Destiny</h3>
+
+            <p>
+                In the quiet moments when the world fades away,
+                I find myself reflecting on the beautiful truth
+                that meeting you has changed my life.
+
+                Every encounter, every shared laugh, and every
+                whispered secret has woven a connection I never
+                want to take for granted.
+
+                Sometimes it feels as though the universe gently
+                guided our paths toward each other, and I’m
+                thankful it did.
+
+                I love the way your eyes light up when you talk
+                about your passions, the warmth of your smile
+                that brightens my hardest days, and the peace
+                I find simply being around you.
+
+                You are not just a part of my story, Shiro;
+                you are one of its most beautiful chapters.
+
+                With you, I look forward to a future full of
+                love, adventure, growth, and little moments
+                that become unforgettable memories.
+
+                If life gave me the chance to begin again,
+                I would still hope to find my way to you. ❤️
+            </p>
+        </div>
+
+        <!-- MESSAGE 2 -->
+
+        <div class="card">
+            <small>MESSAGE 02 · YOUR SUPPORT</small>
+
+            <h3>My Light in Every Season</h3>
+
+            <p>
+                Your unwavering support has been a beacon of
+                light in my life, guiding me through both
+                challenging and joyful moments.
+
+                Your presence makes every experience richer
+                and reminds me that I don’t have to face
+                everything alone.
+
+                You celebrate my small victories as if they
+                were great achievements, and when life feels
+                uncertain, your kindness helps me find
+                my courage again.
+
+                I may not always have the perfect words to
+                express it, but I notice the way you care,
+                the way you listen, and the way you stand
+                beside me.
+
+                Thank you for being a source of comfort,
+                strength, and encouragement.
+
+                I hope I can give you that same warmth
+                in return: to cheer you on, protect your
+                peace, celebrate your dreams, and be someone
+                you can lean on.
+
+                I cherish you more than you know, my love. 🤍
+            </p>
+        </div>
+
+        <!-- MESSAGE 3 -->
+
+        <div class="card">
+            <small>MESSAGE 03 · YOUR BIRTHDAY</small>
+
+            <h3>Keep Shining, Shiro</h3>
+
+            <p>
+                On this special day, as we celebrate your
+                birthday, I want you to know how much you
+                mean to me and to everyone lucky enough
+                to know you.
+
+                Your vibrant spirit and infectious laughter
+                bring light into a room, and your kindness
+                reminds people of the beauty in life.
+
+                Keep shining brightly, Shiro, and never
+                doubt the good you bring into this world.
+
+                As you step into a new year of life, may
+                it bring you peace, good health, exciting
+                adventures, answered prayers, and
+                opportunities that match your potential.
+
+                And congratulations on your educational
+                achievement and certificate!
+
+                I’m genuinely proud of your effort
+                and dedication. May this milestone be
+                the beginning of even greater success.
+
+                Celebrate yourself today—you have so much
+                to be proud of.
+
+                Happy birthday, my love! 🎂🎓
+            </p>
+        </div>
+
+        <!-- MESSAGE 4 -->
+
+        <div class="card">
+            <small>MESSAGE 04 · OUR DREAMS</small>
+
+            <h3>A Beautiful Life Ahead</h3>
+
+            <p>
+                The dream of building a wealthy, meaningful,
+                and fulfilling life is a journey we take
+                one step at a time.
+
+                I believe our future is shaped not only
+                by luck, but by dedication, wise choices,
+                patience, and faith in what we can become.
+
+                Every effort we make—learning, growing,
+                building good relationships, and reaching
+                for opportunities—brings us closer to
+                the life we imagine.
+
+                I want us to keep encouraging each other
+                to dream boldly and work steadily, while
+                remembering that true richness also lives
+                in peace, health, laughter, and the people
+                who love us.
+
+                May we celebrate each other’s progress,
+                learn from every setback, and never stop
+                believing that better days are possible.
+
+                Here’s to big dreams, honest work,
+                beautiful memories, and a future we
+                can be proud of.
+
+                Let’s keep growing, together. ✨
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PHOTO GALLERY -->
+
+<section>
+
+    <div class="section-title">
+        <small>Our memories</small>
+        <h2>Little Moments, Big Feelings 📸</h2>
+        <p>Every picture holds a moment worth keeping.</p>
+    </div>
+
+    <div class="gallery">
+
+        <div class="photo">
+            <img src="images/memory-1.jpg" alt="Our special memory">
+            <p>A moment close to my heart</p>
+        </div>
+
+        <div class="photo">
+            <img src="images/birthday-star.jpg" alt="Shiro celebrating her achievement">
+            <p>Look at you, shining so beautifully</p>
+        </div>
+
+        <div class="photo">
+            <img src="images/memory-2.jpg" alt="A lovely memory">
+            <p>Another memory I treasure</p>
+        </div>
+
+        <div class="photo">
+            <img src="images/memory-3.jpg" alt="A happy selfie memory">
+            <p>Us, just being us ❤️</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- LOVE QUESTIONS -->
+
+<section>
+
+    <div class="section-title">
+        <small>A little promise</small>
+        <h2>Will You Keep Choosing Us? 💗</h2>
+        <p>
+            Tap your answer to these little questions
+            from Michael.
+        </p>
+    </div>
+
+    <div class="questions">
+
+        <div class="question">
+            <h3>
+                Would you remain by my side,
+                even when life gets difficult?
+            </h3>
+
+            <button onclick="answer(this, 'Yes, I will ❤️')">
+                Yes, I will
+            </button>
+
+            <button onclick="answer(this, 'Always, my love 💕')">
+                Always
+            </button>
+
+            <div class="answer"></div>
+        </div>
+
+        <div class="question">
+            <h3>
+                Will you keep choosing me,
+                the way I keep choosing you?
+            </h3>
+
+            <button onclick="answer(this, 'Every time 💗')">
+                Every time
+            </button>
+
+            <button onclick="answer(this, 'Of course!')">
+                Of course
+            </button>
+
+            <div class="answer"></div>
+        </div>
+
+        <div class="question">
+            <h3>
+                Can I keep making you smile
+                for many more birthdays?
+            </h3>
+
+            <button onclick="answer(this, 'You better! 😄')">
+                You better!
+            </button>
+
+            <button onclick="answer(this, 'I would love that ❤️')">
+                I would love that
+            </button>
+
+            <div class="answer"></div>
+        </div>
+
+        <div class="question">
+            <h3>
+                Will you keep making beautiful
+                memories with me?
+            </h3>
+
+            <button onclick="answer(this, 'Yes, let’s make many more ✨')">
+                Yes, let's
+            </button>
+
+            <button onclick="answer(this, 'Our story continues ❤️')">
+                Our story continues
+            </button>
+
+            <div class="answer"></div>
+        </div>
+
+        <div class="question">
+            <h3>
+                When we look back years from now,
+                will you still hold my hand?
+            </h3>
+
+            <button onclick="answer(this, 'I will, always 🤍')">
+                I will
+            </button>
+
+            <button onclick="answer(this, 'Here’s to us ❤️')">
+                Here's to us
+            </button>
+
+            <div class="answer"></div>
+        </div>
+
+        <div class="question">
+            <h3>
+                One last question…
+                am I still your favourite person?
+            </h3>
+
+            <button onclick="answer(this, 'You are my favourite ❤️')">
+                Yes, you are
+            </button>
+
+            <button onclick="answer(this, 'Don’t even ask 😘')">
+                Don't even ask
+            </button>
+
+            <div class="answer"></div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CERTIFICATE -->
+
+<section>
+
+    <div class="section-title">
+        <small>A proud moment</small>
+        <h2>Congratulations on Your Certificate 🎓</h2>
+        <p>
+            Your effort deserves to be celebrated.
+            This little keepsake is from Michael,
+            with pride and love.
+        </p>
+    </div>
+
+    <div class="certificate">
+
+        <div class="certificate-inner">
+
+            <div class="seal">✦ ✧ ✦</div>
+
+            <p>
+                A SPECIAL KEEPSAKE OF CONGRATULATIONS
+            </p>
+
+            <h2>Certificate of Achievement</h2>
+
+            <p>This is lovingly presented to</p>
+
+            <h3>Shiro (Wanjiku)</h3>
+
+            <p>
+                In celebration of your educational
+                achievement and the certificate
+                you have earned.
+            </p>
+
+            <p>
+                May your knowledge, determination,
+                and hard work lead you to even
+                greater opportunities.
+            </p>
+
+            <p>
+                <strong>
+                    Keep learning. Keep growing.
+                    Keep shining.
+                </strong>
+            </p>
+
+            <div class="signature">
+                With love and pride — Michael
+            </div>
+
+        </div>
+
+    </div>
+
+    <p style="text-align:center;margin-top:15px;color:#805d70;">
+        This is a decorative birthday keepsake,
+        not an official academic certificate.
+    </p>
+
+</section>
+
+<!-- NEW YEAR OF LIFE -->
+
+<section>
+
+    <div class="section-title">
+        <small>Your next chapter</small>
+
+        <h2>Welcome to Your New Year, Shiro ✨</h2>
+
+        <p>
+            Congratulations on entering another
+            beautiful year of life.
+            May this chapter bring fresh opportunities,
+            answered prayers, growth, and dreams
+            coming true.
+        </p>
+    </div>
+
+    <div class="wishes">
+
+        <div class="card">
+            <h3>More Joy 🌸</h3>
+
+            <p>
+                May laughter find you often,
+                peace stay close to your heart,
+                and happiness meet you
+                in the little things.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>More Success 🎓</h3>
+
+            <p>
+                May every lesson, every effort,
+                and every brave step open doors
+                to the future you dream of.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>More Memories ❤️</h3>
+
+            <p>
+                May we share new adventures,
+                celebrate your wins, and keep
+                building a story filled with
+                kindness and love.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SONG -->
+
+<section>
+
+    <div class="section-title">
+        <small>Our song</small>
+        <h2>Press Play and Enjoy 🎶</h2>
+
+        <p>
+            Let this song be part of
+            your birthday moment.
+        </p>
+    </div>
+
+    <div class="music">
+
+        <iframe
+            src="https://www.youtube.com/embed/5JaK7fupLH4?rel=0"
+            title="Our birthday song"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+        </iframe>
+
+        <p style="margin-top:20px;">
+            If the song doesn't play here,
+            <a href="https://music.youtube.com/watch?v=5JaK7fupLH4"
+               target="_blank">
+                listen on YouTube Music
+            </a>.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- FINAL SURPRISE -->
+
+<section id="surprise">
+
+    <div class="final">
+
+        <h2>For You, Shiro ❤️</h2>
+
+        <p>
+            May your smile stay bright,
+            your heart stay hopeful,
+            and your dreams keep coming true.
+
+            I’m proud of the woman you are
+            and excited for all the beautiful
+            things still ahead of you.
+        </p>
+
+        <button class="button"
+                onclick="showFinal()">
+            Tap for Your Final Birthday Wish ✨
+        </button>
+
+        <p id="finalMessage">
+            No matter how many birthdays come,
+            I’ll be grateful for every chapter
+            we share.
+
+            Happy birthday, my love.
+            Congratulations on your achievement.
+
+            Keep shining.
+
+            — Michael ❤️
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+    Made with love by Michael,
+    just for Shiro (Wanjiku) ❤️
+</footer>
+
+<script>
+
+/* LOVE QUESTION ANSWERS */
+
+function answer(button, message) {
+
+    const question = button.parentElement;
+
+    question.querySelector(".answer").textContent = message;
+
+    question.querySelectorAll("button").forEach(btn => {
+        btn.disabled = true;
+        btn.style.opacity = "0.6";
+    });
+
+}
+
+/* FINAL MESSAGE */
+
+function showFinal() {
+
+    document.getElementById("finalMessage").style.display = "block";
+
+    celebrate();
+
+}
+
+/* CONFETTI ANIMATION */
+
+function celebrate() {
+
+    const symbols = ["❤️", "💕", "✨", "🌸", "💗", "🎉"];
+
+    for (let i = 0; i < 50; i++) {
+
+        const confetti = document.createElement("span");
+
+        confetti.className = "confetti";
+
+        confetti.textContent =
+            symbols[Math.floor(Math.random() * symbols.length)];
+
+        confetti.style.left = Math.random() * 100 + "vw";
+
+        confetti.style.animationDuration =
+            (3 + Math.random() * 3) + "s";
+
+        confetti.style.animationDelay =
+            Math.random() + "s";
+
+        document.body.appendChild(confetti);
+
+        setTimeout(() => {
+            confetti.remove();
+        }, 7000);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
